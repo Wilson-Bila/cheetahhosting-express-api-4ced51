@@ -1,2 +1,7 @@
-# cheetahhosting-express-api-4ced51
-Deploy via Cheetah Hosting - 2026-05-12 22:10
+A Boiler plate for REST API using node mongoose express
+
+## Usage
+    $ npm install
+    $ cp .env.example .env
+    $ npm start
+
